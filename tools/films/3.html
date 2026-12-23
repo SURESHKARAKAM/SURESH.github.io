@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><body><script src="kit.js"></script><style>
+#q{left:742px;top:58px;height:76px;border-radius:99px;padding:0 34px;display:flex;align-items:center;font-size:27px;font-weight:560;white-space:nowrap;transform-origin:50% 50%}
+.ch{width:300px;height:98px;padding:17px 22px;font-size:22px;border-radius:20px}.ch b{display:block;font-size:23.5px}.ch em{position:absolute;right:20px;top:18px;font-style:normal;font-weight:680;color:var(--c)}.ch::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:5px;border-radius:0 6px 6px 0;background:var(--c)}
+#a{left:776px;top:590px;width:640px;height:226px;padding:30px 38px;font-size:29px;line-height:1.28;font-weight:560;letter-spacing:-.02em}.chips{position:absolute;left:38px;bottom:30px;display:flex;gap:10px}.chips span{display:flex;align-items:center;gap:10px;padding:9px 17px;border-radius:99px;background:#dfe7f4;font-size:20.5px;font-weight:600}.chips span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.lg{font-size:22px;font-weight:600;white-space:nowrap}
+</style><div id=stage></div><script>
+D=13;const bg=canvas(1),fx=canvas(2),top_=canvas(4),back=backdrop('#040a1e','#0a1d4a',[[1080,460,480,'#2a55ad',.85],[1380,760,300,'#8c3a18',.5],[700,240,300,'#1b3c86',.6]],21,200);
+const col=['#f09a5c','#7fb0ff','#f3f4f8'],nm=['ARP','TRP','Confluence'];
+$('#stage').innerHTML=`<div class=lt id=q></div>`+[['Supplier record','.89',0],['Delivery note','.86',1],['Invoice handling','.93',2]].map(([a,b,c])=>`<div class="dk ch" style="--c:${col[c]}"><b>${nm[c]}</b><span class=mut>${a}</span><em>${b}</em></div>`).join('')+`<div class=lt id=a><span></span><div class=chips>${nm.map((n,i)=>`<span style="--c:${['#d06a2c','#3c78d8','#8b97ae'][i]}">${n}</span>`).join('')}</div></div>`;
+const r=R(33),gs=()=>{let s=0;for(let i=0;i<5;i++)s+=r();return(s-2.5)/1.1};const pts=[];
+for(let i=0;i<6200;i++){const k=i%3,u=Math.pow(r(),.72),rad=26+470*u,th=k*TAU/3+rad*.0088+gs()*.40*(1.15-u*.4);pts.push({x:Math.cos(th)*rad,y:gs()*(58-rad*.07),z:Math.sin(th)*rad,k,m:Math.pow(r(),5),p:r()*TAU})}
+const hits=[[0,205],[1,235],[2,190]].map(([k,rad])=>{const th=k*TAU/3+rad*.0088;return{x:Math.cos(th)*rad,y:-6,z:Math.sin(th)*rad,k}});const Q='What happens when an invoice arrives late?',A='Log it in ARP, attach the delivery note, and finance reviews it within two days.';
+const slot=[[676,600],[1254,226],[1248,640]];
+window.seek=t=>{const w=TAU*t/D;back(bg,t,Math.sin(w)*18,Math.cos(w)*8);fx.clearRect(0,0,W,H);top_.clearRect(0,0,W,H);
+  const ask=win(t,6.6,12.6,.8,.7),cm=cam({yaw:.55+.30*Math.sin(w),pitch:-.66+.05*Math.cos(w),f:1050,dist:0,cx:1086,cy:L(478,360,ask*.62)});const O=cm(0,0,0);
+  glow(fx,O.x,O.y,210,'#cfe0ff',.55);fx.globalCompositeOperation='lighter';const dim=1-.42*ask;const hitOn=win(t,3.7,6.9,.5,.5);
+  for(const p of pts){const q=cm(p.x,p.y,p.z);const a=(.26+.74*p.m)*cl(1.05-q.z/900)*dim*(.8+.2*Math.sin(w*2+p.p));fx.globalAlpha=cl(a);const s=(1.5+2.6*p.m)*q.k;if(p.m>.42)fx.drawImage(sprite(col[p.k]),q.x-s*4,q.y-s*4,s*8,s*8);else{fx.fillStyle=col[p.k];fx.fillRect(q.x-s/2,q.y-s/2,s,s)}}fx.globalAlpha=1;
+  const rp=seg(t,3.15,4.5);if(rp>0&&rp<1){for(const o of[0,.16]){const v=cl(rp-o);fx.strokeStyle=rgba('#ffffff',.75*(1-v)*(v>0));fx.lineWidth=2.6;fx.beginPath();for(let i=0;i<=72;i++){const a=i/72*TAU,q=cm(Math.cos(a)*330*E.o(v),0,Math.sin(a)*330*E.o(v));i?fx.lineTo(q.x,q.y):fx.moveTo(q.x,q.y)}fx.stroke()}}
+  fx.globalCompositeOperation='source-over';
+  const cp=E.io(seg(t,2.35,3.25));if(cp>0&&t<3.6){for(let i=0;i<16;i++){const v=cl(cp-i*.018),x=L(1090,O.x,v)+Math.sin(v*Math.PI)*150,y=L(98,O.y,v);glow(top_,x,y,46-i*2.4,'#ffffff',(1-i/16)*.75*(1-seg(t,3.25,3.6)))}}
+  hits.forEach((h,i)=>{const q=cm(h.x,h.y,h.z),on=hitOn*E.s(seg(t,3.75+i*.16,4.25+i*.16));if(on>.01){fx.save();fx.globalCompositeOperation='lighter';fx.strokeStyle=rgba(col[h.k],.85*on);fx.lineWidth=2.6;fx.beginPath();fx.moveTo(O.x,O.y);fx.lineTo(L(O.x,q.x,on),L(O.y,q.y,on));fx.stroke();fx.restore();glow(fx,q.x,q.y,74,col[h.k],on);glow(fx,q.x,q.y,26,'#ffffff',on)}
+    const inn=E.o(seg(t,4.25+i*.2,4.95+i*.2)),go=E.io(seg(t,6.05,6.85)),el=$$('.ch')[i],[sx,sy]=slot[i];const x=L(L(q.x-150,sx,inn),946,go),y=L(L(q.y-49,sy,inn),640,go)+Math.sin(w*2+i*2)*5*(1-go);el.style.transform=`translate(${x}px,${y}px) scale(${L(.3,1,inn)*(1-.35*go)})`;el.style.opacity=cl(inn*1.5)*(1-seg(t,6.45,6.85));
+    if(inn>0&&go<.3){fx.strokeStyle=rgba(col[h.k],.5*inn*(1-go*3));fx.lineWidth=2;fx.beginPath();fx.moveTo(q.x,q.y);fx.lineTo(x+150,y+49);fx.stroke()}});
+  const qp=E.b(seg(t,.25,.7)),qo=E.io(seg(t,2.05,2.42)),qe=$('#q');qe.textContent=type(Q,seg(t,.55,1.85))||'\u00a0';qe.style.minWidth='640px';qe.style.opacity=cl(seg(t,.25,.55))*(1-seg(t,2.2,2.42));qe.style.transform=`scale(${L(.9,1,qp)*(1-.85*qo)},${L(.9,1,qp)*(1-.6*qo)})`;
+  const an=E.o(seg(t,6.6,7.3)),ao=E.io(seg(t,12.05,12.65)),ae=$('#a');ae.style.opacity=cl(an*1.4)*(1-ao);ae.style.transform=`translateY(${(1-an)*60+ao*50}px) rotateX(${(1-an)*-22}deg) rotateY(-5deg)`;$('#a span').textContent=type(A,seg(t,7.1,8.9));$$('.chips span').forEach((e,i)=>{const p=seg(t,8.95+i*.17,9.35+i*.17);e.style.opacity=p;e.style.transform=`scale(${L(.85,1,E.b(p))})`})};
+ready();
+</script>

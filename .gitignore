@@ -1,0 +1,6 @@
+node_modules/
+*.png
+!assets/**
+tools/avatar/frames.json
+tools/avatar/*.wav
+tools/avatar/ravi.json

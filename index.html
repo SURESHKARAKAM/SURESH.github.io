@@ -1,410 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Suresh Karakam - Agentic AI Engineer with expertise in Azure Generative AI, Azure Data Engineering, and enterprise AI solutions">
-    <meta name="keywords"
-        content="Agentic AI, Azure AI, Generative AI, Data Engineer, Azure OpenAI, RAG, CrewAI, AutoGen">
-    <meta name="author" content="Suresh Karakam">
-    <title>Suresh Karakam | Agentic AI Engineer</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&display=swap"
-        rel="stylesheet">
-
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suresh Karakam | Copilot Studio & Azure AI Engineer</title>
+<meta name="description" content="Suresh Karakam builds AI agents on Microsoft Copilot Studio, Power Platform and Azure AI: agents that answer from approved documents, show their sources, and ask a person before anything critical runs.">
+<meta name="author" content="Suresh Karakam">
+<link rel="canonical" href="https://sureshkarakam.github.io/SURESH.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Suresh Karakam, Copilot Studio & Azure AI Engineer">
+<meta property="og:description" content="AI agents that answer from approved documents, show their sources, and ask a person before anything critical runs.">
+<meta property="og:url" content="https://sureshkarakam.github.io/SURESH.github.io/">
+<meta property="og:image" content="https://sureshkarakam.github.io/SURESH.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050B1C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><style>.work,.results{height:auto}.work-pin,.res-pin{position:static;height:auto}.panels{flex-direction:column;height:auto}.panel .body{position:static;opacity:1;visibility:visible;transform:none;width:auto}.tab{display:none}.track{width:auto;height:auto;flex-wrap:wrap}</style></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Suresh Karakam","jobTitle":"AI Engineer","worksFor":{"@type":"Organization","name":"Capgemini"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"alumniOf":"Sree Vahini Institute of Technology","email":"mailto:sureshaiagentic448@gmail.com","url":"https://sureshkarakam.github.io/SURESH.github.io/","sameAs":["https://www.linkedin.com/in/suresh-karakam-162026169/","https://github.com/SURESHKARAKAM/"],"knowsAbout":["Microsoft Copilot Studio","Azure AI Foundry","Azure OpenAI","Retrieval-augmented generation","Power Platform","Azure Databricks"]}
+</script>
 </head>
-
 <body>
-    <div class="background-animation"></div>
+<a class="skip" href="#about">Skip to content</a>
+<canvas id="sky" aria-hidden="true"></canvas>
 
-    <!-- HERO SECTION -->
-    <section id="hero" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">SURESH KARAKAM</h1>
-                <p class="hero-subtitle">Agentic AI Engineer | Azure Generative AI | Azure Data Engineer</p>
-                <p class="hero-description">
-                    Building next-generation enterprise AI solutions with Azure AI Foundry, CrewAI, and Microsoft
-                    AutoGen.
-                    4 years of experience transforming data into intelligent, autonomous systems.
-                </p>
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">
-                        <span>📧</span>
-                        Get In Touch
-                    </a>
-                    <a href="#projects" class="btn btn-outline">
-                        <span>🚀</span>
-                        View Projects
-                    </a>
-                </div>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">SK</span><span class="brand-name">Suresh Karakam</span></a>
+  <nav class="pill" id="menu" aria-label="Sections">
+    <span class="pill-dot" aria-hidden="true"></span>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#results">Results</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-tools">
+    <button type="button" class="round" id="motion" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5.5v13M16 5.5v13"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+    <button type="button" class="round" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h16"/></svg></button>
+  </div>
+</header>
 
-                <!-- Stats -->
-                <div class="stats-grid">
-                    <div class="stat-card fade-in">
-                        <span class="stat-value">4+</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat-card fade-in">
-                        <span class="stat-value">92%</span>
-                        <span class="stat-label">RAG Accuracy</span>
-                    </div>
-                    <div class="stat-card fade-in">
-                        <span class="stat-value">500+</span>
-                        <span class="stat-label">Daily Queries</span>
-                    </div>
-                    <div class="stat-card fade-in">
-                        <span class="stat-value">40%</span>
-                        <span class="stat-label">Efficiency Gain</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<main>
+<section class="hero" id="top">
+  <div class="hero-pin">
+    <div class="hero-static" aria-hidden="true">
+      <img class="hs-far" src="data:," data-src="assets/img/gas-far-s.webp" alt=""><img class="hs-name" src="data:," data-src="assets/img/name.webp" alt=""><img class="hs-mid" src="data:," data-src="assets/img/gas-mid-s.webp" alt=""><img class="hs-me" src="data:," data-src="assets/img/suresh.webp" alt=""><img class="hs-near" src="data:," data-src="assets/img/gas-near-s.webp" alt=""><video class="hs-av" playsinline preload="none" tabindex="-1"></video>
+    </div>
+    <video class="intro-src" id="introVid" playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+    <p class="sr" role="img" aria-label="Portrait of Suresh Karakam, smiling in a navy shirt, standing among rust-coloured nebula clouds under a starry sky"></p>
+    <div class="talk" id="talk" role="group" aria-label="Spoken introduction">
+      <button type="button" class="talk-go" id="talkGo"><span class="t-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-p" d="M9 5.8l9.4 6.2L9 18.2z"/><path class="i-s" d="M3.5 9.6v4.8H7l4.5 3.9V5.7L7 9.6z"/><path class="i-on" d="M15 9.2a4 4 0 0 1 0 5.6M17.6 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="i-off" d="M15.5 9.7l4.8 4.6M20.3 9.7l-4.8 4.6"/></svg></span><span class="t-l">Play my intro</span></button>
+      <button type="button" class="talk-x" id="talkStop" aria-label="Skip the introduction" title="Skip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>
+    </div>
+    <p class="sr">What the introduction says: Hi! I’m Suresh Karakam. Welcome to my corner of the universe. I’m an AI engineer at Capgemini, in Hyderabad. I build AI agents with Microsoft Copilot Studio and Azure. My agents answer from approved documents, show their sources, and ask a person before anything critical runs. Scroll down, and I’ll show you what I’ve built.</p>
+    <div class="hero-copy">
+      <h1><span class="h1-name">Suresh Karakam</span>Copilot Studio &amp; Azure AI Engineer</h1>
+      <div class="hero-side">
+        <div class="pitch"><p>I build AI agents that answer from approved documents, show their sources, and ask a person before anything critical runs.</p><p class="say" id="say" aria-hidden="true"></p></div>
+        <div class="row"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="assets/Suresh_Karakam_Resume.pdf" download>Résumé (PDF)</a></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- SUMMARY SECTION -->
-    <section id="summary" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Professional Summary</h2>
-            </div>
-            <div class="glass-card fade-in">
-                <p style="font-size: 1.1rem; line-height: 1.8;">
-                    Agentic AI Engineer with <strong>4 years of total experience</strong>, including <strong>3 years as
-                        an Azure Data Engineer</strong> and <strong>1 year</strong> of hands-on experience building
-                    <strong>Generative AI and Agentic AI solutions</strong> on Azure. Strong experience with
-                    <strong>Azure AI Foundry, Azure OpenAI</strong>, and <strong>RAG-based architectures</strong>,
-                    combined with deep expertise in <strong>Azure Databricks, PySpark</strong>, and <strong>Lakehouse
-                        design</strong>. Hands-on exposure to <strong>CrewAI</strong> and <strong>Microsoft
-                        AutoGen</strong> for agent orchestration concepts. Proven ability to build enterprise-grade AI
-                    solutions integrated with real-time data pipelines.
-                </p>
-            </div>
-        </div>
-    </section>
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <h2>Hi, I’m <i>Suresh.</i></h2>
+      <p class="lead">I’m a Copilot Studio developer and Azure AI engineer with five years of experience, now at Capgemini in Hyderabad.</p>
+      <p>I design agents on Microsoft Copilot Studio and the Power Platform, along with the retrieval, tool calling and memory behind them on Azure AI Foundry, Azure OpenAI and Vertex AI.</p>
+      <p>I started as a data engineer, building Databricks and PySpark lakehouses for regulated clients. It shows in how I build agents: access follows the user’s permissions, every answer traces back to its source, and a person approves anything business-critical.</p>
+      <div class="row"><a class="btn" href="assets/Suresh_Karakam_Resume.pdf" download>Résumé (PDF)</a><a class="btn ghost" href="https://www.linkedin.com/in/suresh-karakam-162026169/" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="https://github.com/SURESHKARAKAM/" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
 
-    <!-- TECHNICAL SKILLS SECTION -->
-    <section id="skills" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Technical Skills</h2>
-            </div>
+    <div class="lanyard" id="lanyard">
+      <svg class="strap" aria-hidden="true"><defs><linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-300" y2="-90"><stop offset="0" stop-color="#b54a1e" stop-opacity="0"/><stop offset="1" stop-color="#b54a1e"/></linearGradient></defs><path id="strapB" stroke="url(#fade)"/><path id="strapA"/><text dy="3.4"><textPath href="#strapA" startOffset="0">SURESH KARAKAM &#160; AI ENGINEER &#160; SURESH KARAKAM &#160; AI ENGINEER &#160; SURESH KARAKAM &#160; AI ENGINEER</textPath></text></svg>
+      <div class="card" id="card">
+        <span class="clip" aria-hidden="true"></span>
+        <button type="button" class="card-in" id="cardFlip" aria-pressed="false" aria-describedby="cardHint">
+          <span class="face front">
+            <span class="hole" id="hole"><img src="assets/img/suresh-id.webp" width="640" height="613" alt="Suresh Karakam"></span>
+            <span class="f-top"><span class="mark">SK</span><span>Engineer ID<small>Hyderabad, India</small></span></span>
+            <span class="f-name">Suresh Karakam</span>
+            <span class="f-role">AI Engineer, Capgemini</span>
+            <span class="f-foot"><span>Building since<b>2022</b></span><span>Certifications<b>5</b></span><span class="bars" aria-hidden="true"></span></span>
+          </span>
+          <span class="face back">
+            <svg class="qr" viewBox="0 0 33 33" role="img" aria-label="QR code that opens my LinkedIn profile"><path d="M0 0h7v1H0zM8 0h2v1H8zM12 0h1v1H12zM14 0h1v1H14zM16 0h6v1H16zM23 0h1v1H23zM26 0h7v1H26zM0 1h1v1H0zM6 1h1v1H6zM8 1h1v1H8zM10 1h2v1H10zM14 1h1v1H14zM16 1h1v1H16zM18 1h1v1H18zM20 1h4v1H20zM26 1h1v1H26zM32 1h1v1H32zM0 2h1v1H0zM2 2h3v1H2zM6 2h1v1H6zM9 2h1v1H9zM11 2h1v1H11zM13 2h4v1H13zM18 2h1v1H18zM20 2h1v1H20zM22 2h1v1H22zM24 2h1v1H24zM26 2h1v1H26zM28 2h3v1H28zM32 2h1v1H32zM0 3h1v1H0zM2 3h3v1H2zM6 3h1v1H6zM8 3h2v1H8zM12 3h1v1H12zM15 3h1v1H15zM18 3h2v1H18zM23 3h1v1H23zM26 3h1v1H26zM28 3h3v1H28zM32 3h1v1H32zM0 4h1v1H0zM2 4h3v1H2zM6 4h1v1H6zM11 4h1v1H11zM16 4h2v1H16zM19 4h4v1H19zM26 4h1v1H26zM28 4h3v1H28zM32 4h1v1H32zM0 5h1v1H0zM6 5h1v1H6zM10 5h1v1H10zM12 5h6v1H12zM19 5h2v1H19zM22 5h1v1H22zM24 5h1v1H24zM26 5h1v1H26zM32 5h1v1H32zM0 6h7v1H0zM8 6h1v1H8zM10 6h1v1H10zM12 6h1v1H12zM14 6h1v1H14zM16 6h1v1H16zM18 6h1v1H18zM20 6h1v1H20zM22 6h1v1H22zM24 6h1v1H24zM26 6h7v1H26zM8 7h2v1H8zM15 7h4v1H15zM20 7h1v1H20zM22 7h2v1H22zM0 8h1v1H0zM2 8h2v1H2zM5 8h3v1H5zM10 8h1v1H10zM14 8h2v1H14zM17 8h2v1H17zM21 8h1v1H21zM26 8h1v1H26zM29 8h1v1H29zM31 8h2v1H31zM1 9h1v1H1zM3 9h1v1H3zM5 9h1v1H5zM7 9h3v1H7zM11 9h4v1H11zM16 9h4v1H16zM21 9h1v1H21zM23 9h1v1H23zM26 9h2v1H26zM29 9h2v1H29zM32 9h1v1H32zM2 10h1v1H2zM5 10h3v1H5zM9 10h1v1H9zM11 10h3v1H11zM16 10h1v1H16zM18 10h1v1H18zM20 10h2v1H20zM23 10h1v1H23zM26 10h4v1H26zM31 10h2v1H31zM1 11h1v1H1zM3 11h3v1H3zM7 11h3v1H7zM12 11h1v1H12zM15 11h1v1H15zM17 11h1v1H17zM20 11h1v1H20zM22 11h3v1H22zM27 11h1v1H27zM29 11h1v1H29zM32 11h1v1H32zM0 12h2v1H0zM3 12h4v1H3zM14 12h1v1H14zM16 12h1v1H16zM19 12h2v1H19zM23 12h1v1H23zM25 12h1v1H25zM27 12h3v1H27zM1 13h1v1H1zM4 13h1v1H4zM8 13h2v1H8zM11 13h1v1H11zM14 13h1v1H14zM19 13h4v1H19zM27 13h1v1H27zM29 13h3v1H29zM0 14h2v1H0zM3 14h1v1H3zM5 14h4v1H5zM10 14h1v1H10zM17 14h3v1H17zM21 14h1v1H21zM24 14h1v1H24zM26 14h1v1H26zM0 15h2v1H0zM3 15h1v1H3zM5 15h1v1H5zM10 15h2v1H10zM13 15h3v1H13zM19 15h3v1H19zM25 15h3v1H25zM30 15h1v1H30zM2 16h2v1H2zM6 16h2v1H6zM9 16h6v1H9zM18 16h1v1H18zM20 16h3v1H20zM25 16h2v1H25zM28 16h3v1H28zM1 17h2v1H1zM5 17h1v1H5zM7 17h3v1H7zM11 17h1v1H11zM13 17h4v1H13zM20 17h1v1H20zM22 17h2v1H22zM26 17h1v1H26zM28 17h2v1H28zM32 17h1v1H32zM0 18h8v1H0zM9 18h3v1H9zM13 18h3v1H13zM18 18h1v1H18zM20 18h2v1H20zM26 18h3v1H26zM30 18h2v1H30zM0 19h1v1H0zM5 19h1v1H5zM8 19h3v1H8zM14 19h5v1H14zM20 19h1v1H20zM24 19h2v1H24zM28 19h1v1H28zM31 19h2v1H31zM0 20h1v1H0zM2 20h5v1H2zM8 20h3v1H8zM12 20h5v1H12zM20 20h3v1H20zM27 20h1v1H27zM29 20h2v1H29zM0 21h2v1H0zM5 21h1v1H5zM7 21h2v1H7zM11 21h2v1H11zM15 21h3v1H15zM19 21h1v1H19zM22 21h3v1H22zM26 21h1v1H26zM29 21h1v1H29zM32 21h1v1H32zM3 22h1v1H3zM5 22h11v1H5zM17 22h2v1H17zM21 22h1v1H21zM23 22h5v1H23zM31 22h2v1H31zM1 23h1v1H1zM3 23h3v1H3zM7 23h1v1H7zM9 23h1v1H9zM12 23h1v1H12zM14 23h2v1H14zM18 23h2v1H18zM24 23h1v1H24zM26 23h1v1H26zM28 23h2v1H28zM0 24h1v1H0zM2 24h1v1H2zM4 24h4v1H4zM10 24h1v1H10zM13 24h1v1H13zM17 24h2v1H17zM22 24h7v1H22zM31 24h1v1H31zM8 25h1v1H8zM10 25h1v1H10zM13 25h4v1H13zM19 25h1v1H19zM24 25h1v1H24zM28 25h2v1H28zM0 26h7v1H0zM8 26h2v1H8zM14 26h1v1H14zM17 26h3v1H17zM21 26h4v1H21zM26 26h1v1H26zM28 26h1v1H28zM0 27h1v1H0zM6 27h1v1H6zM8 27h3v1H8zM12 27h4v1H12zM17 27h2v1H17zM20 27h2v1H20zM23 27h2v1H23zM28 27h3v1H28zM32 27h1v1H32zM0 28h1v1H0zM2 28h3v1H2zM6 28h1v1H6zM9 28h2v1H9zM14 28h5v1H14zM21 28h1v1H21zM23 28h6v1H23zM30 28h1v1H30zM32 28h1v1H32zM0 29h1v1H0zM2 29h3v1H2zM6 29h1v1H6zM8 29h3v1H8zM12 29h1v1H12zM14 29h1v1H14zM16 29h2v1H16zM23 29h2v1H23zM27 29h1v1H27zM30 29h1v1H30zM32 29h1v1H32zM0 30h1v1H0zM2 30h3v1H2zM6 30h1v1H6zM8 30h3v1H8zM15 30h3v1H15zM21 30h7v1H21zM29 30h1v1H29zM0 31h1v1H0zM6 31h1v1H6zM9 31h2v1H9zM12 31h1v1H12zM14 31h1v1H14zM17 31h3v1H17zM22 31h3v1H22zM26 31h3v1H26zM32 31h1v1H32zM0 32h7v1H0zM8 32h3v1H8zM12 32h1v1H12zM16 32h4v1H16zM21 32h1v1H21zM23 32h1v1H23zM28 32h1v1H28zM30 32h1v1H30z"/></svg>
+            <span class="b-t">Scan to connect on LinkedIn</span>
+            <span class="b-s">sureshaiagentic448@gmail.com</span>
+          </span>
+        </button>
+      </div>
+      <p class="hint" id="cardHint">Drag the card, or tap to flip it</p>
+    </div>
 
-            <div class="skills-grid">
-                <div class="skill-category fade-in">
-                    <h3>🤖 Agentic AI & Generative AI</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Azure AI Foundry</span>
-                        <span class="skill-tag">Azure OpenAI</span>
-                        <span class="skill-tag">GPT-4 / GPT-4o</span>
-                        <span class="skill-tag">CrewAI</span>
-                        <span class="skill-tag">Microsoft AutoGen</span>
-                        <span class="skill-tag">RAG Architecture</span>
-                        <span class="skill-tag">Tool Calling</span>
-                        <span class="skill-tag">Function Calling</span>
-                        <span class="skill-tag">Agent Memory</span>
-                        <span class="skill-tag">Human-in-the-Loop</span>
-                        <span class="skill-tag">LangChain</span>
-                        <span class="skill-tag">LangGraph</span>
-                    </div>
-                </div>
+    <div class="side">
+    <dl class="facts">
+      <div><dt>Now</dt><dd>AI Engineer at Capgemini</dd></div>
+      <div><dt>Before</dt><dd>Accenture, 2022 to 2026</dd></div>
+      <div><dt>Focus</dt><dd>Copilot Studio, RAG and agentic AI</dd></div>
+      <div><dt>Certified</dt><dd>Azure AI Engineer, Databricks Data Engineer, and three more</dd></div>
+      <div><dt>Degree</dt><dd>Bachelor of Engineering, 2019</dd></div>
+    </dl>
+    <p class="motto"><i>From the raw pipeline to the final answer.</i></p>
+    </div>
+  </div>
+</section>
 
-                <div class="skill-category fade-in">
-                    <h3>☁️ Azure Data Engineering</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Azure Databricks</span>
-                        <span class="skill-tag">PySpark</span>
-                        <span class="skill-tag">Spark SQL</span>
-                        <span class="skill-tag">Delta Lake</span>
-                        <span class="skill-tag">ACID Transactions</span>
-                        <span class="skill-tag">Time Travel</span>
-                        <span class="skill-tag">Schema Evolution</span>
-                        <span class="skill-tag">Azure Data Factory</span>
-                        <span class="skill-tag">ADLS Gen2</span>
-                        <span class="skill-tag">Unity Catalog</span>
-                    </div>
-                </div>
+<section class="plate" id="skills">
+  <div class="wrap">
+    <div class="head">
+      <h2>The periodic table <i>of my stack.</i></h2>
+      <p>62 elements in six families. Pick a family to light it up, or point at any tile to see where I use it.</p>
+    </div>
+    <div class="fam" role="group" aria-label="Filter by family">
+      <button type="button" data-fam="ms" aria-pressed="false">Copilot &amp; Power Platform</button>
+      <button type="button" data-fam="ai" aria-pressed="false">AI platforms</button>
+      <button type="button" data-fam="craft" aria-pressed="false">Agent craft</button>
+      <button type="button" data-fam="data" aria-pressed="false">Azure data</button>
+      <button type="button" data-fam="cloud" aria-pressed="false">GCP &amp; AWS</button>
+      <button type="button" data-fam="code" aria-pressed="false">Programming</button>
+    </div>
+    <div class="ptable" id="ptable">
+      <ul class="tiles">
+          <li style="--r:1;--c:1" data-f="code"><button type="button" tabindex="0" data-n="Python" data-d="The everyday language: agent services, pipeline code and release checks."><small>1</small><b>Py</b><span>Python</span></button></li>
+          <li style="--r:1;--c:18" data-f="code"><button type="button" tabindex="-1" data-n="SQL" data-d="Queries that agents run through tool calls."><small>2</small><b>Sq</b><span>SQL</span></button></li>
+          <li style="--r:2;--c:1" data-f="code"><button type="button" tabindex="-1" data-n="FastAPI" data-d="Serves deployed agent services."><small>3</small><b>Fa</b><span>FastAPI</span></button></li>
+          <li style="--r:2;--c:2" data-f="code"><button type="button" tabindex="-1" data-n="REST APIs" data-d="One of the tools agents can call."><small>4</small><b>Ra</b><span>REST APIs</span></button></li>
+          <li style="--r:2;--c:13" data-f="ms"><button type="button" tabindex="-1" data-n="Copilot Studio" data-d="Topics, generative orchestration, knowledge, actions and connected agents. The core of both Capgemini projects."><small>5</small><b>Cs</b><span>Copilot Studio</span></button></li>
+          <li style="--r:2;--c:14" data-f="ms"><button type="button" tabindex="-1" data-n="Microsoft 365 Copilot" data-d="A channel for the Imperial Brands assistant."><small>6</small><b>Mc</b><span>M365 Copilot</span></button></li>
+          <li style="--r:2;--c:15" data-f="ms"><button type="button" tabindex="-1" data-n="Power Automate" data-d="Scheduled and event-driven flows: alerts, daily digests, pre-meeting briefs."><small>7</small><b>Pa</b><span>Power Automate</span></button></li>
+          <li style="--r:2;--c:16" data-f="ms"><button type="button" tabindex="-1" data-n="Dataverse" data-d="Custom table and security role behind agent reporting."><small>8</small><b>Dv</b><span>Dataverse</span></button></li>
+          <li style="--r:2;--c:17" data-f="ms"><button type="button" tabindex="-1" data-n="Power Fx" data-d="Logic inside topics and Adaptive Cards."><small>9</small><b>Fx</b><span>Power Fx</span></button></li>
+          <li style="--r:2;--c:18" data-f="ms"><button type="button" tabindex="-1" data-n="Adaptive Cards" data-d="Conversation screens matched to approved wireframes."><small>10</small><b>Ac</b><span>Adaptive Cards</span></button></li>
+          <li style="--r:3;--c:1" data-f="code"><button type="button" tabindex="-1" data-n="Git" data-d="Version control."><small>11</small><b>Gi</b><span>Git</span></button></li>
+          <li style="--r:3;--c:2" data-f="code"><button type="button" tabindex="-1" data-n="Azure DevOps" data-d="Automated deployment."><small>12</small><b>Do</b><span>Azure DevOps</span></button></li>
+          <li style="--r:3;--c:13" data-f="ms"><button type="button" tabindex="-1" data-n="Power Platform Connectors" data-d="Custom actions into cloud-hosted back ends."><small>13</small><b>Cn</b><span>Connectors</span></button></li>
+          <li style="--r:3;--c:14" data-f="ms"><button type="button" tabindex="-1" data-n="ALM &amp; CLI" data-d="Versioned solutions moved from Dev to UAT as managed packages."><small>14</small><b>Al</b><span>ALM &amp; CLI</span></button></li>
+          <li style="--r:3;--c:15" data-f="ms"><button type="button" tabindex="-1" data-n="Microsoft Entra ID" data-d="Sign-in, and security groups that gate confidential answers."><small>15</small><b>Id</b><span>Entra ID</span></button></li>
+          <li style="--r:3;--c:16" data-f="ms"><button type="button" tabindex="-1" data-n="Microsoft Graph" data-d="Reads SharePoint, OneDrive and Outlook with the user’s own access."><small>16</small><b>Mg</b><span>Microsoft Graph</span></button></li>
+          <li style="--r:3;--c:17" data-f="ms"><button type="button" tabindex="-1" data-n="SharePoint &amp; OneDrive" data-d="The approved documents that agents answer from."><small>17</small><b>Sp</b><span>SharePoint</span></button></li>
+          <li style="--r:3;--c:18" data-f="ms"><button type="button" tabindex="-1" data-n="Teams &amp; Outlook" data-d="Where people meet the agents, and what the agents read."><small>18</small><b>Tm</b><span>Teams &amp; Outlook</span></button></li>
+          <li style="--r:4;--c:1" data-f="code"><button type="button" tabindex="-1" data-n="Azure Functions" data-d="Serverless back ends on Azure."><small>19</small><b>Fn</b><span>Azure Functions</span></button></li>
+          <li style="--r:4;--c:2" data-f="code"><button type="button" tabindex="-1" data-n="App Service" data-d="Hosts the FastAPI agent services."><small>20</small><b>As</b><span>App Service</span></button></li>
+          <li style="--r:4;--c:3" data-f="data"><button type="button" tabindex="-1" data-n="Azure Databricks" data-d="Jobs tuned to run 10x faster through partitioning."><small>21</small><b>Db</b><span>Databricks</span></button></li>
+          <li style="--r:4;--c:4" data-f="data"><button type="button" tabindex="-1" data-n="PySpark &amp; Spark SQL" data-d="Batch and streaming pipelines."><small>22</small><b>Ps</b><span>PySpark &amp; Spark SQL</span></button></li>
+          <li style="--r:4;--c:5" data-f="data"><button type="button" tabindex="-1" data-n="Delta Lake" data-d="Storage layer of the Medallion lakehouse."><small>23</small><b>Dl</b><span>Delta Lake</span></button></li>
+          <li style="--r:4;--c:6" data-f="data"><button type="button" tabindex="-1" data-n="Azure Data Factory" data-d="Orchestrates the Azure pipelines."><small>24</small><b>Df</b><span>Data Factory</span></button></li>
+          <li style="--r:4;--c:7" data-f="data"><button type="button" tabindex="-1" data-n="ADLS Gen2" data-d="The lake under the lakehouse."><small>25</small><b>Ad</b><span>ADLS Gen2</span></button></li>
+          <li style="--r:4;--c:8" data-f="data"><button type="button" tabindex="-1" data-n="Unity Catalog" data-d="Governance and access control for data."><small>26</small><b>Uc</b><span>Unity Catalog</span></button></li>
+          <li style="--r:4;--c:9" data-f="data"><button type="button" tabindex="-1" data-n="Azure SQL" data-d="A source that agents query through tools."><small>27</small><b>Az</b><span>Azure SQL</span></button></li>
+          <li style="--r:4;--c:10" data-f="data"><button type="button" tabindex="-1" data-n="Key Vault" data-d="Keeps agent secrets out of code."><small>28</small><b>Kv</b><span>Key Vault</span></button></li>
+          <li style="--r:4;--c:11" data-f="data"><button type="button" tabindex="-1" data-n="Monitor &amp; Log Analytics" data-d="Alerts and pipeline health."><small>29</small><b>Mo</b><span>Azure Monitor</span></button></li>
+          <li style="--r:4;--c:12" data-f="data"><button type="button" tabindex="-1" data-n="Logic Apps" data-d="Automated monitoring and notifications."><small>30</small><b>La</b><span>Logic Apps</span></button></li>
+          <li style="--r:4;--c:13" data-f="ai"><button type="button" tabindex="-1" data-n="Azure AI Foundry" data-d="Prompt versioning, evaluation and deployment governance."><small>31</small><b>Af</b><span>Azure AI Foundry</span></button></li>
+          <li style="--r:4;--c:14" data-f="ai"><button type="button" tabindex="-1" data-n="Azure OpenAI" data-d="GPT-4 and GPT-4o behind the RAG agents."><small>32</small><b>Oa</b><span>Azure OpenAI</span></button></li>
+          <li style="--r:4;--c:15" data-f="ai"><button type="button" tabindex="-1" data-n="Vertex AI" data-d="Google Cloud’s AI platform."><small>33</small><b>Vx</b><span>Vertex AI</span></button></li>
+          <li style="--r:4;--c:16" data-f="ai"><button type="button" tabindex="-1" data-n="Gemini" data-d="Google’s models, through Vertex AI."><small>34</small><b>Gm</b><span>Gemini</span></button></li>
+          <li style="--r:4;--c:17" data-f="ai"><button type="button" tabindex="-1" data-n="Azure AI Search" data-d="Retrieval for RAG agents serving 500+ queries a day."><small>35</small><b>Se</b><span>Azure AI Search</span></button></li>
+          <li style="--r:4;--c:18" data-f="ai"><button type="button" tabindex="-1" data-n="Embeddings" data-d="Turns documents into something an agent can search by meaning."><small>36</small><b>Em</b><span>Embeddings</span></button></li>
+          <li style="--r:5;--c:1" data-f="code"><button type="button" tabindex="-1" data-n="Docker" data-d="Containers for agent services."><small>37</small><b>Dk</b><span>Docker</span></button></li>
+          <li style="--r:5;--c:2" data-f="code"><button type="button" tabindex="-1" data-n=".NET Core" data-d="Used for integration work."><small>38</small><b>Nt</b><span>.NET Core</span></button></li>
+          <li style="--r:5;--c:3" data-f="cloud"><button type="button" tabindex="-1" data-n="Cloud Run" data-d="GCP: serverless containers."><small>39</small><b>Ru</b><span>Cloud Run</span></button></li>
+          <li style="--r:5;--c:4" data-f="cloud"><button type="button" tabindex="-1" data-n="Kubernetes" data-d="Container orchestration."><small>40</small><b>K8</b><span>Kubernetes</span></button></li>
+          <li style="--r:5;--c:5" data-f="cloud"><button type="button" tabindex="-1" data-n="BigQuery" data-d="GCP: warehouse for batch pipelines."><small>41</small><b>Bq</b><span>BigQuery</span></button></li>
+          <li style="--r:5;--c:6" data-f="cloud"><button type="button" tabindex="-1" data-n="Dataflow" data-d="GCP: stream and batch processing."><small>42</small><b>Dw</b><span>Dataflow</span></button></li>
+          <li style="--r:5;--c:7" data-f="cloud"><button type="button" tabindex="-1" data-n="Pub/Sub" data-d="GCP: event streaming."><small>43</small><b>Pb</b><span>Pub/Sub</span></button></li>
+          <li style="--r:5;--c:8" data-f="cloud"><button type="button" tabindex="-1" data-n="Cloud Composer" data-d="GCP: managed Airflow."><small>44</small><b>Cc</b><span>Cloud Composer</span></button></li>
+          <li style="--r:5;--c:9" data-f="cloud"><button type="button" tabindex="-1" data-n="Amazon S3" data-d="AWS: object storage."><small>45</small><b>S3</b><span>Amazon S3</span></button></li>
+          <li style="--r:5;--c:10" data-f="cloud"><button type="button" tabindex="-1" data-n="AWS Glue" data-d="AWS: data integration jobs."><small>46</small><b>Gl</b><span>AWS Glue</span></button></li>
+          <li style="--r:5;--c:11" data-f="cloud"><button type="button" tabindex="-1" data-n="AWS Lambda" data-d="AWS: serverless functions."><small>47</small><b>Lm</b><span>AWS Lambda</span></button></li>
+          <li style="--r:5;--c:12" data-f="cloud"><button type="button" tabindex="-1" data-n="Redshift" data-d="AWS: data warehouse."><small>48</small><b>Rs</b><span>Redshift</span></button></li>
+          <li style="--r:5;--c:13" data-f="ai"><button type="button" tabindex="-1" data-n="LangChain" data-d="Building blocks for LLM apps."><small>49</small><b>Lc</b><span>LangChain</span></button></li>
+          <li style="--r:5;--c:14" data-f="ai"><button type="button" tabindex="-1" data-n="LangGraph" data-d="Agent workflows drawn as graphs."><small>50</small><b>Lg</b><span>LangGraph</span></button></li>
+          <li style="--r:5;--c:15" data-f="ai"><button type="button" tabindex="-1" data-n="MCP" data-d="Model Context Protocol: a standard way to plug tools into agents."><small>51</small><b>Mp</b><span>MCP</span></button></li>
+          <li style="--r:5;--c:16" data-f="ai"><button type="button" tabindex="-1" data-n="CrewAI" data-d="Role-based multi-agent framework."><small>52</small><b>Cr</b><span>CrewAI</span></button></li>
+          <li style="--r:5;--c:17" data-f="ai"><button type="button" tabindex="-1" data-n="AutoGen" data-d="Microsoft’s multi-agent framework."><small>53</small><b>Ag</b><span>AutoGen</span></button></li>
+          <li style="--r:5;--c:18" data-f="ai"><button type="button" tabindex="-1" data-n="Azure AI SDKs" data-d="Python SDKs for Azure AI services."><small>54</small><b>Sd</b><span>Azure AI SDKs</span></button></li>
+          <li style="--r:7;--c:6" data-f="craft"><button type="button" tabindex="-1" data-n="RAG" data-d="Retrieval-augmented generation: 92% accuracy across 500+ daily queries."><small>55</small><b>Rg</b><span>RAG</span></button></li>
+          <li style="--r:7;--c:7" data-f="craft"><button type="button" tabindex="-1" data-n="Tool &amp; function calling" data-d="Agents that act on SQL, Databricks and REST APIs."><small>56</small><b>Tc</b><span>Tool calling</span></button></li>
+          <li style="--r:7;--c:8" data-f="craft"><button type="button" tabindex="-1" data-n="Conversation memory" data-d="Follow-ups and a welcome back for returning users."><small>57</small><b>Cm</b><span>Chat memory</span></button></li>
+          <li style="--r:7;--c:9" data-f="craft"><button type="button" tabindex="-1" data-n="Vector memory" data-d="Long-term recall for agents, built on embeddings."><small>58</small><b>Vm</b><span>Vector memory</span></button></li>
+          <li style="--r:7;--c:10" data-f="craft"><button type="button" tabindex="-1" data-n="Human in the loop" data-d="A person approves business-critical actions."><small>59</small><b>Hl</b><span>Human in the loop</span></button></li>
+          <li style="--r:7;--c:11" data-f="craft"><button type="button" tabindex="-1" data-n="Prompt engineering" data-d="Multi-step prompt workflows, versioned in Foundry."><small>60</small><b>Pe</b><span>Prompting</span></button></li>
+          <li style="--r:7;--c:12" data-f="craft"><button type="button" tabindex="-1" data-n="LLM evaluation" data-d="Scores outputs against defined criteria, run after run."><small>61</small><b>Ev</b><span>LLM evaluation</span></button></li>
+          <li style="--r:7;--c:13" data-f="craft"><button type="button" tabindex="-1" data-n="Audit logging" data-d="Prompts, tool calls and approvals, all traceable."><small>62</small><b>Au</b><span>Audit logging</span></button></li>
+      </ul>
+      <div class="readout" id="readout" data-f="ms" aria-live="polite">
+        <b class="r-sym" aria-hidden="true">Cs</b>
+        <div><p class="r-fam">Copilot &amp; Power Platform</p><p class="r-name">Copilot Studio</p><p class="r-note">Topics, generative orchestration, knowledge, actions and connected agents. The core of both Capgemini projects.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <div class="skill-category fade-in">
-                    <h3>💻 Programming & Frameworks</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">REST APIs</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Azure DevOps</span>
-                    </div>
-                </div>
+<section class="work" id="work">
+  <div class="work-pin">
+    <div class="wrap">
+      <div class="head">
+        <h2>Things I’ve <i>built.</i></h2>
+        <p>Five agents, from Teams assistants to pipeline watchdogs. The videos are illustrations with sample data, not client screens.</p>
+      </div>
+      <div class="panels" id="panels">
 
-                <div class="skill-category fade-in">
-                    <h3>🌐 Multi-Cloud Experience</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">AWS S3</span>
-                        <span class="skill-tag">AWS Glue</span>
-                        <span class="skill-tag">AWS Lambda</span>
-                        <span class="skill-tag">Amazon Redshift</span>
-                        <span class="skill-tag">GCP BigQuery</span>
-                        <span class="skill-tag">Dataflow</span>
-                        <span class="skill-tag">Pub/Sub</span>
-                        <span class="skill-tag">Cloud Composer</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <article class="panel" data-v="1-knowledge-assistant">
+          <video muted loop playsinline preload="none" poster="assets/video/1-knowledge-assistant.webp" aria-hidden="true" tabindex="-1"></video>
+          <button type="button" class="tab"><span>Employee Knowledge Assistant</span></button>
+          <div class="body">
+            <p class="meta">Imperial Brands, at Capgemini<span>Nov 2026 to present</span></p>
+            <h3>Employee Knowledge Assistant</h3>
+            <p>Two connected Copilot Studio agents that answer employees’ questions from approved SharePoint documents. Every answer shows its source and when that source was last updated.</p>
+            <ul>
+              <li>Confidential files sit behind a second agent, open only to an authorised Entra ID group</li>
+              <li>No approved answer means a clear fallback, never a guess from general AI knowledge</li>
+              <li>Tested by 10 people, around 20 issues fixed, usage reported through Dataverse</li>
+            </ul>
+            <p class="tags"><span>Copilot Studio</span><span>SharePoint</span><span>Entra ID</span><span>Dataverse</span><span>Power Automate</span></p>
+          </div>
+        </article>
 
-    <!-- EXPERIENCE SECTION -->
-    <section id="experience" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Professional Experience</h2>
-            </div>
+        <article class="panel" data-v="2-executive-agent">
+          <video muted loop playsinline preload="none" poster="assets/video/2-executive-agent.webp" aria-hidden="true" tabindex="-1"></video>
+          <button type="button" class="tab"><span>Executive AI Agent Platform</span></button>
+          <div class="body">
+            <p class="meta">Aramex, at Capgemini<span>Jun to Oct 2026</span></p>
+            <h3>Executive AI Agent Platform</h3>
+            <p>An agent for C-suite leaders with nine capabilities, from knowledge retrieval and document evaluation to executive briefings and meeting automation.</p>
+            <ul>
+              <li>Alerts, daily digests and pre-meeting briefs arrive without anyone asking</li>
+              <li>Grounded on SharePoint, OneDrive and Outlook, within each user’s own access</li>
+              <li>Prompts, tool calls and approvals are logged, with a human check before critical actions</li>
+            </ul>
+            <p class="tags"><span>Copilot Studio</span><span>Microsoft Graph</span><span>Power Automate</span><span>GCP back end</span></p>
+          </div>
+        </article>
 
-            <div class="timeline">
-                <!-- Current Role -->
-                <div class="timeline-item fade-in">
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div>
-                                <h3 class="timeline-title">Agentic AI & Generative AI Engineer</h3>
-                                <p class="timeline-company">Accenture | Hyderabad</p>
-                            </div>
-                            <span class="timeline-period">Feb 2024 – Present</span>
-                        </div>
-                        <ul>
-                            <li>Designed and implemented agentic AI workflows using <strong>Azure AI Foundry</strong>,
-                                enabling LLMs to autonomously reason, plan, and assist in enterprise use cases</li>
-                            <li>Built RAG agent serving <strong>500+ daily queries</strong> with <strong>92%
-                                    accuracy</strong>, reducing support ticket resolution time by <strong>40%</strong>
-                                (30 → 18 mins)</li>
-                            <li>Implemented LLM-driven reasoning and decision-support workflows, allowing AI agents to
-                                analyze inputs, generate insights, and suggest next actions for business and operational
-                                scenarios</li>
-                            <li>Integrated tool-calling mechanisms to enable AI agents to interact with <strong>SQL
-                                    databases, Azure Databricks jobs, and REST APIs</strong> for data retrieval and task
-                                execution</li>
-                            <li>Implemented vector-based memory using embeddings, enabling agents to retain historical
-                                context, prior interactions, and incident knowledge across sessions</li>
-                            <li>Designed <strong>human-in-the-loop</strong> agent workflows to support approval,
-                                validation, and governance before executing critical actions</li>
-                            <li>Deployed agent-backed GenAI services using <strong>FastAPI</strong>, making AI-driven
-                                capabilities available to internal enterprise users</li>
-                            <li>Gained hands-on exposure to <strong>CrewAI</strong> and <strong>Microsoft
-                                    AutoGen</strong> while experimenting with agent orchestration patterns, role-based
-                                agents, and reasoning workflows</li>
-                        </ul>
-                    </div>
-                </div>
+        <article class="panel" data-v="3-knowledge-chatbot">
+          <video muted loop playsinline preload="none" poster="assets/video/3-knowledge-chatbot.webp" aria-hidden="true" tabindex="-1"></video>
+          <button type="button" class="tab"><span>Enterprise Knowledge Chatbot</span></button>
+          <div class="body">
+            <p class="meta">Accenture<span>RAG chatbot</span></p>
+            <h3>Enterprise Knowledge Chatbot</h3>
+            <p>A generative AI chatbot that answers business and operational questions from three sources at once: ARP, TRP and Confluence.</p>
+            <ul>
+              <li>Retrieval with Azure OpenAI embeddings and Azure AI Search</li>
+              <li>Content prepared in Databricks before it is indexed</li>
+              <li>Prompts and evaluations managed in Azure AI Foundry</li>
+            </ul>
+            <p class="tags"><span>Azure OpenAI</span><span>Azure AI Search</span><span>Databricks</span><span>AI Foundry</span></p>
+          </div>
+        </article>
 
-                <!-- Previous Role -->
-                <div class="timeline-item fade-in">
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <div>
-                                <h3 class="timeline-title">Azure Data Engineer</h3>
-                                <p class="timeline-company">Accenture | Hyderabad</p>
-                            </div>
-                            <span class="timeline-period">Feb 2022 – Jan 2024</span>
-                        </div>
-                        <ul>
-                            <li>Built and managed end-to-end cloud data pipelines on Microsoft Azure to support
-                                real-time analytics and business intelligence for enterprise clients in highly regulated
-                                sectors</li>
-                            <li>Used <strong>Azure Data Factory</strong> to securely extract and load data from
-                                on-premises systems into <strong>Azure Data Lake Storage (ADLS Gen2)</strong></li>
-                            <li>Designed a modular data lakehouse using the <strong>Medallion Architecture</strong>
-                                (Bronze, Silver, Gold layers) with Delta Lake on Databricks</li>
-                            <li>Developed scalable streaming data solutions with <strong>PySpark and Spark Structured
-                                    Streaming</strong>, incorporating checkpointing and recovery logic</li>
-                            <li>Improved data pipeline performance by <strong>10x</strong> through optimization
-                                techniques like smart partitioning, broadcast joins, and resource tuning</li>
-                            <li>Enforced strong data governance and security using <strong>Databricks Unity
-                                    Catalog</strong>, implementing role-based access, end-to-end lineage tracking, and
-                                policy-driven data sharing</li>
-                            <li>Integrated <strong>Azure DevOps</strong> with Git for source control, enabling
-                                collaborative development and automated deployment</li>
-                            <li>Set up monitoring and alerting using <strong>Azure Monitor and Logic Apps</strong> to
-                                detect failures and track pipeline health</li>
-                            <li>Extended cloud expertise to <strong>Google Cloud Platform (GCP)</strong> using BigQuery,
-                                Dataflow, Pub/Sub, and Cloud Composer</li>
-                            <li>Gained hands-on experience with <strong>AWS data services</strong> including S3, Glue,
-                                Lambda, and Redshift</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <article class="panel" data-v="4-pipeline-monitor">
+          <video muted loop playsinline preload="none" poster="assets/video/4-pipeline-monitor.webp" aria-hidden="true" tabindex="-1"></video>
+          <button type="button" class="tab"><span>Pipeline Monitoring Agent</span></button>
+          <div class="body">
+            <p class="meta">Accenture<span>Autonomous agent</span></p>
+            <h3>Autonomous Pipeline Monitoring Agent</h3>
+            <p>An agent that watches Azure Data Factory and Databricks pipelines, reads the failures, logs and SLA breaches, and explains what went wrong.</p>
+            <ul>
+              <li>Writes the root-cause summary and recommends the fix</li>
+              <li>Investigates by calling tools in SQL and Databricks</li>
+              <li>Reasoning runs on Azure OpenAI</li>
+            </ul>
+            <p class="tags"><span>Azure OpenAI</span><span>Data Factory</span><span>Databricks</span><span>Tool calling</span></p>
+          </div>
+        </article>
 
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Key Projects</h2>
-            </div>
+        <article class="panel" data-v="5-data-quality">
+          <video muted loop playsinline preload="none" poster="assets/video/5-data-quality.webp" aria-hidden="true" tabindex="-1"></video>
+          <button type="button" class="tab"><span>Data Quality &amp; Governance Agent</span></button>
+          <div class="body">
+            <p class="meta">Accenture<span>Autonomous agent</span></p>
+            <h3>Autonomous Data Quality &amp; Governance Agent</h3>
+            <p>An LLM assistant that reads profiling results, anomalies and schema changes across Databricks and ADLS Gen2.</p>
+            <ul>
+              <li>Flags what changed and what looks wrong in the data</li>
+              <li>Waits for a person to approve before anything is remediated</li>
+              <li>Built that way for compliance and auditability</li>
+            </ul>
+            <p class="tags"><span>Databricks</span><span>ADLS Gen2</span><span>Human approval</span></p>
+          </div>
+        </article>
 
-            <div class="projects-grid">
-                <div class="project-card fade-in">
-                    <div class="project-number">PROJECT 01</div>
-                    <h3 class="project-title">Enterprise Knowledge Chatbot</h3>
-                    <div class="project-description">
-                        <ul>
-                            <li>Built enterprise GenAI chatbot to answer business queries from <strong>ARP, TRP systems,
-                                    and Confluence</strong></li>
-                            <li>Implemented <strong>RAG architecture</strong> using Azure OpenAI embeddings and Azure AI
-                                Search</li>
-                            <li>Used Azure Databricks to preprocess structured and unstructured content</li>
-                            <li>Managed prompts, evaluations, and deployments using <strong>Azure AI Foundry</strong>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <div class="project-card fade-in">
-                    <div class="project-number">PROJECT 02</div>
-                    <h3 class="project-title">Autonomous Pipeline Monitoring Agent</h3>
-                    <div class="project-description">
-                        <ul>
-                            <li>Developed Agentic AI system to monitor <strong>Azure Data Factory and Databricks
-                                    pipelines</strong></li>
-                            <li>Analyzed pipeline failures, job logs, and SLA breaches using <strong>Azure OpenAI
-                                    reasoning</strong></li>
-                            <li>Generated root cause analysis summaries and remediation recommendations</li>
-                            <li>Integrated with SQL databases and Databricks using <strong>tool calling</strong></li>
-                        </ul>
-                    </div>
-                </div>
+<section class="exp" id="experience">
+  <div class="wrap">
+    <div class="head">
+      <h2>Where I’ve <i>worked.</i></h2>
+      <p>Newest first. Each stop bent the path toward the next one.</p>
+    </div>
+    <div class="path" id="path">
+      <svg class="traj" id="traj" aria-hidden="true"><path class="t-base"/><path class="t-on"/><g class="probe"><circle r="11"/><circle r="4"/></g></svg>
+      <ol class="stops">
+        <li class="stop">
+          <img class="planet" src="assets/img/planet-1.webp" width="760" height="760" loading="lazy" alt="">
+          <p class="yr">2026</p>
+          <div class="job">
+            <p class="when">Jun 2026 to present, Hyderabad</p>
+            <h3>AI Engineer</h3><p class="org">Capgemini</p>
+            <ul>
+              <li><b>Imperial Brands.</b> Copilot Studio knowledge assistant for 20 to 25 employees: two connected agents, sourced answers, Entra ID access control, and Dev to UAT releases as managed solutions.</li>
+              <li><b>Aramex.</b> Executive AI agent for C-suite leaders. Led end-to-end delivery of nine capabilities, from requirements and live demos to sign-off.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="stop">
+          <img class="planet" src="assets/img/planet-2.webp" width="460" height="460" loading="lazy" alt="">
+          <p class="yr">2024</p>
+          <div class="job">
+            <p class="when">Feb 2024 to May 2026, Hyderabad</p>
+            <h3>Agentic AI &amp; Generative AI Engineer</h3><p class="org">Accenture</p>
+            <ul>
+              <li>Built RAG agents on Azure OpenAI and Azure AI Search that serve 500+ queries a day at 92% accuracy, and cut support resolution time by 40%.</li>
+              <li>Gave agents tools for Azure SQL, Databricks and REST APIs, plus vector-based memory and human approval for critical actions.</li>
+              <li>Deployed agent services with FastAPI on App Service and containers, secured with Key Vault and Managed Identities.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="stop">
+          <img class="planet" src="assets/img/planet-3.webp" width="460" height="460" loading="lazy" alt="">
+          <p class="yr">2022</p>
+          <div class="job">
+            <p class="when">Feb 2022 to Jan 2024, Hyderabad</p>
+            <h3>Azure Data Engineer</h3><p class="org">Accenture</p>
+            <ul>
+              <li>Built Azure pipelines with Data Factory, ADLS Gen2 and a Medallion lakehouse on Delta Lake for regulated enterprise clients.</li>
+              <li>Developed PySpark streaming pipelines and made Databricks jobs run 10x faster through partitioning and tuning.</li>
+              <li>Enforced Unity Catalog governance, and automated deployment and monitoring.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="stop">
+          <img class="planet" src="assets/img/planet-4.webp" width="460" height="460" loading="lazy" alt="">
+          <p class="yr">2015</p>
+          <div class="job">
+            <p class="when">2015 to 2019, Tiruvuru</p>
+            <h3>Bachelor of Engineering</h3><p class="org">Sree Vahini Institute of Technology</p>
+            <p>Graduated with 7.0 out of 10.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
 
-                <div class="project-card fade-in">
-                    <div class="project-number">PROJECT 03</div>
-                    <h3 class="project-title">Data Quality & Governance Agent</h3>
-                    <div class="project-description">
-                        <ul>
-                            <li>Built AI-driven assistant to support data quality checks and governance workflows</li>
-                            <li>Used LLMs to analyze profiling results, anomalies, and schema changes</li>
-                            <li>Integrated with <strong>Azure Databricks and ADLS Gen2</strong> to analyze production
-                                datasets</li>
-                            <li>Implemented <strong>human approval steps</strong> before remediation actions for
-                                compliance</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="certs" id="certifications">
+  <div class="wrap certs-grid">
+    <div class="head">
+      <h2>Always <i>learning.</i></h2>
+      <p>Five certifications across AI, data and cloud.</p>
+    </div>
+    <ul class="clist">
+      <li><b>Azure AI Engineer Associate</b><span>Microsoft Certified</span></li>
+      <li><b>Databricks Certified Data Engineer Associate</b><span>Databricks</span></li>
+      <li><b>Power BI Data Analyst Associate</b><span>Microsoft Certified</span></li>
+      <li><b>Azure Fundamentals</b><span>Microsoft Certified</span></li>
+      <li><b>GitHub Copilot Certification (GH-300)</b><span>GitHub</span></li>
+    </ul>
+  </div>
+</section>
 
-    <!-- CERTIFICATIONS SECTION -->
-    <section id="certifications" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Certifications</h2>
-            </div>
+<section class="results" id="results">
+  <div class="res-pin">
+    <div class="track" id="track" tabindex="0" role="region" aria-label="Results, scrolls sideways">
+      <svg class="stars-line" id="constel" aria-hidden="true"><path/></svg>
+      <div class="r0"><h2>Results <i>so far.</i></h2><p>Numbers from the work, joined up.</p></div>
+      <div class="res up" style="--y:.03"><i class="node"></i><b>92%</b><h3>answer accuracy</h3><p>RAG agents built at Accenture on Azure OpenAI and Azure AI Search.</p></div>
+      <div class="res" style="--y:.47"><i class="node"></i><b>500+</b><h3>questions a day</h3><p>Handled by those same agents.</p></div>
+      <div class="res up" style="--y:.02"><i class="node"></i><b>40%</b><h3>less time to resolve support issues</h3><p>Cut by the same agents.</p></div>
+      <div class="res" style="--y:.46"><i class="node"></i><b>10x</b><h3>faster Databricks jobs</h3><p>From partitioning and tuning.</p></div>
+      <div class="res up" style="--y:.01"><i class="node"></i><b>9</b><h3>agent capabilities delivered</h3><p>Led end to end for the Aramex executive agent.</p></div>
+      <div class="res" style="--y:.48"><i class="node"></i><b>~20</b><h3>issues fixed before release</h3><p>Found in test runs of the Imperial Brands assistant, with 10 testers.</p></div>
+    </div>
+  </div>
+</section>
 
-            <div class="cert-grid">
-                <div class="cert-badge fade-in">
-                    <span class="cert-icon">🏆</span>
-                    <span class="cert-name">Databricks Certified Data Engineer Associate</span>
-                </div>
-                <div class="cert-badge fade-in">
-                    <span class="cert-icon">🤖</span>
-                    <span class="cert-name">Microsoft Certified: Azure AI Engineer Associate</span>
-                </div>
-                <div class="cert-badge fade-in">
-                    <span class="cert-icon">📊</span>
-                    <span class="cert-name">Microsoft Certified: Power BI Data Analyst Associate</span>
-                </div>
-                <div class="cert-badge fade-in">
-                    <span class="cert-icon">☁️</span>
-                    <span class="cert-name">Microsoft Certified: Azure Fundamentals</span>
-                </div>
-                <div class="cert-badge fade-in">
-                    <span class="cert-icon">💻</span>
-                    <span class="cert-name">GitHub Copilot Certification (GH-300)</span>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="contact" id="contact">
+  <div class="wrap contact-in">
+    <h2>Let’s <i>talk.</i></h2>
+    <p class="lead">Have an agent to build, or one that needs to earn people’s trust? Write to me.</p>
+    <p class="mail"><a href="mailto:sureshaiagentic448@gmail.com">sureshaiagentic448<wbr>@gmail.com</a><button type="button" class="btn ghost small" id="copy">Copy</button></p>
+    <ul class="links">
+      <li><a href="tel:+919703348112">+91 97033 48112</a></li>
+      <li><a href="https://www.linkedin.com/in/suresh-karakam-162026169/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/SURESHKARAKAM/" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="assets/Suresh_Karakam_Resume.pdf" download>Résumé (PDF)</a></li>
+    </ul>
+  </div>
+  <footer class="wrap foot"><p>© 2026 Suresh Karakam, Hyderabad</p><p>The gas, galaxy and black hole are computed, not photographed.</p></footer>
+</section>
+</main>
 
-    <!-- EDUCATION SECTION -->
-    <section id="education" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Education</h2>
-            </div>
-
-            <div class="glass-card fade-in" style="max-width: 700px; margin: 0 auto;">
-                <h3 style="color: var(--primary-500); margin-bottom: 0.5rem;">Bachelor of Engineering</h3>
-                <p style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0.25rem;">Sree Vahini Institute
-                    of Technology, Tiruvuru</p>
-                <p style="color: var(--text-tertiary); margin-bottom: 0.5rem;">2015 - 2019</p>
-                <p style="color: var(--text-secondary); margin-bottom: 0;">CGPA: <strong
-                        style="color: var(--primary-500);">7.0/10</strong></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section">
-        <div class="container">
-            <div class="section-header fade-in">
-                <h2 class="section-title">Get In Touch</h2>
-            </div>
-
-            <div class="contact-grid">
-                <a href="mailto:sureshaiagentic448@gmail.com" class="contact-card fade-in">
-                    <span class="contact-icon">📧</span>
-                    <div class="contact-label">Email</div>
-                    <div class="contact-value">sureshaiagentic448@gmail.com</div>
-                </a>
-
-                <a href="tel:+919703348112" class="contact-card fade-in">
-                    <span class="contact-icon">📱</span>
-                    <div class="contact-label">Phone</div>
-                    <div class="contact-value">+91 970-334-8112</div>
-                </a>
-
-                <a href="https://www.linkedin.com/in/suresh-karakam-162026169/" target="_blank"
-                    rel="noopener noreferrer" class="contact-card fade-in">
-                    <span class="contact-icon">💼</span>
-                    <div class="contact-label">LinkedIn</div>
-                    <div class="contact-value">View Profile</div>
-                </a>
-
-                <a href="https://github.com/SURESHKARAKAM/" target="_blank" rel="noopener noreferrer"
-                    class="contact-card fade-in">
-                    <span class="contact-icon">💻</span>
-                    <div class="contact-label">GitHub</div>
-                    <div class="contact-value">View Repositories</div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <div class="social-links">
-                <a href="mailto:sureshaiagentic448@gmail.com" class="social-link" aria-label="Email">📧</a>
-                <a href="https://www.linkedin.com/in/suresh-karakam-162026169/" target="_blank"
-                    rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">💼</a>
-                <a href="https://github.com/SURESHKARAKAM/" target="_blank" rel="noopener noreferrer"
-                    class="social-link" aria-label="GitHub">💻</a>
-            </div>
-            <p style="color: var(--text-tertiary);">© 2026 Suresh Karakam. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <!-- JavaScript -->
-    <script src="script.js"></script>
+<script src="js/universe.js" defer></script>
+<script src="js/main.js" defer></script>
 </body>
-
 </html>

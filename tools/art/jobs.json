@@ -1,0 +1,10 @@
+[
+  {"frag": "cliffs.frag", "out": "far.png", "w": 2400, "h": 1000, "tile": 200, "u": {"uSeed": 3.7, "uBase": 0.2, "uValley": 0.2, "uAmp": 0.52, "uZoom": 1.12, "uSlope": 0.34, "uFine": 1.1, "uExpo": 0.3, "uCool": 1.15, "uSoft": 7.0, "uExt": 24, "uHaze": 0.85, "uL": [-0.45, 0.95, -0.42]}},
+  {"frag": "cliffs.frag", "out": "mid.png", "w": 2400, "h": 1100, "tile": 200, "u": {"uSeed": 8.15, "uBase": 0.16, "uValley": 0.4, "uAmp": 0.75, "uZoom": 1.2, "uSlope": 0.38, "uFine": 1.35, "uExpo": 0.31, "uCool": 0.6, "uSoft": 10.0, "uExt": 36, "uHaze": 0.6, "uL": [-0.45, 0.95, -0.42]}},
+  {"frag": "cliffs.frag", "out": "near.png", "w": 2400, "h": 1000, "tile": 200, "u": {"uBase": 0.02, "uValley": 0.46, "uAmp": 0.5, "uZoom": 0.92, "uSlope": 0.26, "uFine": 1.0, "uExpo": 0.33, "uCool": 0.3, "uSoft": 12.0, "uExt": 46, "uHaze": 0.3, "uL": [-0.55, 0.8, 0.36], "uSeed": 77.1}},
+  {"frag": "galaxy.frag", "out": "galaxy.png", "w": 1536, "h": 1536, "tile": 256, "u": {"uSeed": 2.3}},
+  {"frag": "planet.frag", "out": "p1.png", "w": 900, "h": 900, "tile": 300, "u": {"uSeed": 4.2, "uKind": 0, "uRing": 1, "uA": [0.52, 0.21, 0.1], "uB": [0.93, 0.62, 0.36], "uC": [1.0, 0.88, 0.72], "uAtm": [1.0, 0.62, 0.36]}},
+  {"frag": "planet.frag", "out": "p2.png", "w": 640, "h": 640, "tile": 160, "u": {"uSeed": 7.9, "uKind": 1, "uRing": 0, "uA": [0.03, 0.13, 0.34], "uB": [0.36, 0.27, 0.16], "uC": [0.72, 0.56, 0.38], "uAtm": [0.42, 0.66, 1.0]}},
+  {"frag": "planet.frag", "out": "p3.png", "w": 640, "h": 640, "tile": 160, "u": {"uSeed": 3.1, "uKind": 2, "uRing": 0, "uA": [0.2, 0.1, 0.075], "uB": [0.62, 0.33, 0.21], "uC": [0.95, 0.72, 0.52], "uAtm": [0.95, 0.45, 0.24]}},
+  {"frag": "planet.frag", "out": "p4.png", "w": 640, "h": 640, "tile": 160, "u": {"uSeed": 11.7, "uKind": 2, "uRing": 0, "uA": [0.16, 0.18, 0.23], "uB": [0.5, 0.54, 0.62], "uC": [0.88, 0.92, 0.98], "uAtm": [0.45, 0.6, 0.95]}}
+]

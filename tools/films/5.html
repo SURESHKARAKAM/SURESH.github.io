@@ -1,0 +1,31 @@
+<!doctype html><meta charset=utf-8><body><script src="kit.js"></script><style>
+.fl{position:absolute;z-index:5;left:0;top:0;padding:9px 17px;border-radius:99px;font-size:21.5px;font-weight:620;white-space:nowrap;background:#ffd9bd;color:#6b260c}.fl.n{background:#dfe9fb;color:#173a78}
+#rv{left:946px;top:48px;width:602px;height:232px;padding:29px 35px}#rv .k{font-size:21px;color:#b54a1e;font-weight:620}#rv h1{font-size:31px;line-height:1.14;letter-spacing:-.032em;margin:3px 0 8px}#rv p{font-size:23px;color:#41506f;line-height:1.3}
+#bt{position:absolute;left:35px;bottom:27px;width:236px;height:60px;border-radius:17px;color:#fff;display:grid;place-items:center;font-weight:640;font-size:23px}#who{position:absolute;left:292px;bottom:43px;font-size:21px;font-weight:560;color:#52617f}
+#cur{position:absolute;z-index:9;left:0;top:0;width:34px;height:42px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
+</style><div id=stage></div><svg id=cur viewBox="0 0 34 42"><path d="M3 2l26 21-12 1.6 7 13-6.4 3.2-6.6-13.2L3 36z" fill="#fff" stroke="#0c1730" stroke-width="2.4" stroke-linejoin="round"/></svg><script>
+D=13;const bg=canvas(1),fx=canvas(2),back=backdrop('#050d28','#122a5c',[[1080,560,560,'#c25a28',.62],[1300,420,340,'#e59a62',.35],[620,300,320,'#1c3f8c',.7],[1100,860,420,'#0e2f74',.8]],52,190);
+document.body.insertAdjacentHTML('beforeend','<div class=fl>Nulls up 12%</div><div class=fl>Duplicate keys</div><div class=fl>Out of range</div><div class="fl n">New column</div>');
+$('#stage').innerHTML='<div class=lt id=rv><div class=k>Waiting for a person</div><h1>3 anomalies, 1 schema change</h1><p>Proposed: quarantine 42 rows, map the column.</p><div id=bt></div><div id=who></div></div>';
+const NX=22,NZ=14,G=48,r=R(7),jit=Array.from({length:NX*NZ},()=>r());const bad=[[4,4,0],[5,4,0],[4,5,0],[10,8,1],[10,9,1],[18,3,2],[18,4,2]],row=14;
+const hex=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),A=p(a),B=p(b);return`rgb(${A.map((v,i)=>Math.round(L(v,B[i],cl(t)))).join()})`};
+window.seek=t=>{const w=TAU*t/D;back(bg,t,Math.sin(w)*20,0);fx.clearRect(0,0,W,H);
+  const cm=cam({yaw:.52+.055*Math.sin(w),pitch:.56,f:1180,dist:210,cx:1062,cy:600});const sx=seg(t,1.3,4.2),scan=L(-1.5,NX+.5,sx),heal=seg(t,8.1,10.2)*1.5;
+  const cells=[];for(let i=0;i<NX;i++)for(let k=0;k<NZ;k++)cells.push([i,k]);
+  const info=cells.map(([i,k])=>{const X=(i-(NX-1)/2)*G,Z=(k-(NZ-1)/2)*G;return{i,k,X,Z,d:cm(X,0,Z).z}}).sort((a,b)=>b.d-a.d);const tops=[];
+  // floor glow under the grid
+  const f0=cm(0,0,0);fx.save();fx.globalCompositeOperation='lighter';fx.globalAlpha=.5;fx.drawImage(sprite('#3c78e0'),f0.x-760,f0.y-330,1520,660);fx.restore();
+  for(const c of info){const n=jit[c.i*NZ+c.k];let h=20+58*(.5+.5*Math.sin(c.i*.46+c.k*.38+w))*(.55+.45*n)+18*n;const b=bad.find(q=>q[0]===c.i&&q[1]===c.k);const near=Math.exp(-Math.pow((c.i-scan)/1.05,2))*(sx>0&&sx<1);
+    let hot=0;if(b){const on=E.b(seg(scan,c.i,c.i+2.4)),off=E.s(cl(heal-(b[2]*.22)));hot=cl(on)*(1-off);h+=150*Math.max(0,on)*(1-off)}const nc=c.i===row?E.s(seg(scan,row,row+2)):0,fixd=nc*E.s(cl(heal-.35));h+=near*24;
+    const s=G*.40,T=-h,v=[[-s,-s],[s,-s],[s,s],[-s,s]].map(([a,q])=>[cm(c.X+a,0,c.Z+q),cm(c.X+a,T,c.Z+q)]);const lv=cl(h/105),fog=cl(1.10-(c.d+360)/1500,.30,1);
+    let top=hex('#2f62b6','#a9caff',lv+near*.7),lf=hex('#0d2352','#2a5ab0',lv*.8+near*.5),rt=hex('#091a42','#1c4288',lv*.7+near*.4);if(hot>0){const m=(a,b)=>{const p=q=>q.match(/\d+/g).map(Number),A=p(a),B=p(b);return`rgb(${A.map((q,j)=>Math.round(L(q,B[j],hot))).join()})`};top=m(top,'rgb(255,196,142)');lf=m(lf,'rgb(214,98,42)');rt=m(rt,'rgb(140,52,18)')}
+    const side=(a,b,col)=>{fx.fillStyle=col;fx.beginPath();fx.moveTo(v[a][0].x,v[a][0].y);fx.lineTo(v[a][1].x,v[a][1].y);fx.lineTo(v[b][1].x,v[b][1].y);fx.lineTo(v[b][0].x,v[b][0].y);fx.closePath();fx.fill()};
+    fx.globalAlpha=nc>0&&fixd<1?L(1,.42,nc*(1-fixd)):1;const fc=[[0,1,lf],[1,2,rt],[2,3,lf],[3,0,rt]].filter(([a,b])=>(v[b][0].x-v[a][0].x)*(v[a][1].y-v[a][0].y)-(v[b][0].y-v[a][0].y)*(v[a][1].x-v[a][0].x)<0);fc.forEach(q=>side(...q));fx.fillStyle=top;fx.beginPath();v.forEach((q,j)=>j?fx.lineTo(q[1].x,q[1].y):fx.moveTo(q[1].x,q[1].y));fx.closePath();fx.fill();
+    if(nc>0&&fixd<1){fx.globalAlpha=nc*(1-fixd);fx.strokeStyle='#e6f0ff';fx.lineWidth=2;fx.stroke()}fx.globalAlpha=1;if(fog<1){fx.globalAlpha=(1-fog)*.75;fx.fillStyle='#0c1f4a';fx.fill();fx.globalAlpha=1}
+    const tp=cm(c.X,T,c.Z);if(hot>.05)glow(fx,tp.x,tp.y,96*tp.k,'#ff8a45',hot*.62);if(b)tops[b[2]]??=[tp,hot,c.i];if(c.i===row&&c.k===9)tops[3]=[tp,nc*(1-fixd),row]}
+  if(sx>0&&sx<1){const X=(scan-(NX-1)/2)*G,a=cm(X,0,-NZ/2*G),b=cm(X,0,NZ/2*G),c=cm(X,-230,NZ/2*G),d=cm(X,-230,-NZ/2*G),al=Math.min(1,sx*8,(1-sx)*8);fx.save();fx.globalCompositeOperation='lighter';const g=fx.createLinearGradient(0,Math.min(c.y,d.y),0,Math.max(a.y,b.y));g.addColorStop(0,'rgba(200,222,255,0)');g.addColorStop(1,`rgba(200,222,255,${.42*al})`);fx.fillStyle=g;fx.beginPath();for(const p of[a,b,c,d])fx.lineTo(p.x,p.y);fx.fill();fx.strokeStyle=`rgba(240,247,255,${.95*al})`;fx.lineWidth=3;fx.beginPath();fx.moveTo(a.x,a.y);fx.lineTo(b.x,b.y);fx.stroke();fx.restore()}
+  const off=[[-70,-96],[-60,-112],[-40,-86],[-66,-104]];$$('.fl').forEach((e,j)=>{const q=tops[j];if(!q){e.style.opacity=0;return}const[p,h]=q,x=p.x+off[j][0],y=p.y+off[j][1],a=cl(h*1.6-.3);e.style.opacity=a;e.style.transform=`translate(${x}px,${y+(1-a)*18}px)`;if(a>.02){fx.strokeStyle=rgba(j===3?'#dfe9fb':'#ffd9bd',.8*a);fx.lineWidth=2;fx.beginPath();fx.moveTo(p.x,y+44);fx.lineTo(p.x,p.y-6);fx.stroke()}});
+  const n=E.o(seg(t,4.5,5.2)),o=E.io(seg(t,11.0,11.8)),rv=$('#rv');rv.style.opacity=cl(n*1.4)*(1-o);rv.style.transform=`translateY(${-(1-n)*50-o*44}px) rotateY(-7deg) rotateX(${(1-n)*18}deg)`;const ok=t>7.62;$('#rv .k').textContent=ok?'Approved':'Waiting for a person';$('#rv .k').style.color=ok?'#1f7a4d':'#b54a1e';const b=$('#bt');b.textContent=ok?(t>10?'Fixed':'Applying fix'):'Approve fix';b.style.background=ok?'#1f7a4d':'#0c1c40';b.style.transform=`scale(${1-.06*Math.sin(cl(seg(t,7.46,7.8))*Math.PI)})`;$('#who').textContent=ok?'by the data steward':'';
+  const cu=$('#cur'),cp=E.io(seg(t,6.4,7.4));cu.style.opacity=win(t,6.3,8.5,.25,.35);cu.style.transform=`translate(${L(1400,1128,cp)}px,${L(420,250,cp)}px) scale(${1-.12*Math.sin(cl(seg(t,7.44,7.78))*Math.PI)})`};
+ready();
+</script>
